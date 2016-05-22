@@ -67,3 +67,6 @@ The followings are the list of supported RPCs.
 
 ## Known issues
 Peer communication is under construction. For now, you can test with only one node.
+
+## Project status
+Under heavy construction. Some features are missing and not compatible to Bitcoin. Ex> Standard Transaction checking. Mining does not collect transactions based on priority and fees, but simply collect all valid transactiosn. No block size limit, but need to check the block size. Peer to peer networking is under construction.
