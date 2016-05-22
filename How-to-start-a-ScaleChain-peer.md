@@ -65,8 +65,11 @@ The followings are the list of supported RPCs.
     SignRawTransaction
 ```
 
+## Bitcoin Compatibility
+Peer-to-Peer protocol, block/transaction data format, RPC interfaces, script operations are compatible to Bitcoin.
+
 ## Known issues
 Peer communication is under construction. For now, you can test with only one node.
 
 ## Project status
-Under heavy construction. Some features are missing and not compatible to Bitcoin. Ex> Standard Transaction checking. Mining does not collect transactions based on priority and fees, but simply collect all valid transactiosn. No block size limit, but need to check the block size. Peer to peer networking is under construction.
+Under heavy construction. Some features are missing and not compatible to Bitcoin. Ex> Standard Transaction checking. Mining does not collect transactions based on priority and fees, but simply collect all valid transactiosn. No block size limit, but need to check the block size. Peer to peer networking is under construction. CLI commands are not ready yet.
