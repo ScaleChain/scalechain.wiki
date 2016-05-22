@@ -1,0 +1,43 @@
+# Steps 
+## Download source code
+```
+git clone https://bitbucket.org/scalechain/api_server
+```
+
+## Edit the scalechain configuration file.
+You can edit IP address of peers and also the account name, where a receiving address is generated to get the reward of mining.
+
+scalechain-cli/src/main/resources/scalechain.conf
+```
+scalechain {
+  general {
+    regtest=1
+  }
+  api {
+    port = 8080
+    user = "user"
+    password = "pleasechangethispassword123@.@"
+  }
+  p2p {
+    inbound_port = 7643
+    peers = [
+      { address:"127.0.0.1", port:"7643" },
+      { address:"127.0.0.1", port:"7644" },
+      { address:"127.0.0.1", port:"7645" }
+    ]
+  }
+  network {
+    name = "testnet"
+  }
+  mining {
+    account = "_FOR_TEST_ONLY"
+  }
+}
+```
+
+## Start ScaleChain node.
+Using the following command, start a ScaleChain node. Use -p command parameter to specify the incoming port for P2P communication. RPC port is set to 8080 in the scalechain.conf.
+
+```
+sbt "project scalechain-cli" "run-main io.scalechain.blockchain.cli.ScaleChainPeer -p 7643"
+```
