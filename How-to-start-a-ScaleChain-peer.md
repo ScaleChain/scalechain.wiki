@@ -1,7 +1,7 @@
 # Steps 
 ## Download source code
 ```
-git clone https://bitbucket.org/scalechain/api_server
+git clone https://github.com/scalechain/scalechain
 ```
 
 ## Edit the scalechain configuration file.
