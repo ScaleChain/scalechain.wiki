@@ -41,3 +41,23 @@ Using the following command, start a ScaleChain node. Use -p command parameter t
 ```
 sbt "project scalechain-cli" "run-main io.scalechain.blockchain.cli.ScaleChainPeer -p 7643"
 ```
+
+## List of supported RPCs
+```
+    GetBestBlockHash
+    GetBlock
+    GetBlockHash
+    Help
+    GetPeerInfo
+    DecodeRawTransaction
+    GetRawTransaction
+    SendRawTransaction
+    ImportAddress
+    GetAccount
+    GetAccountAddress
+    GetNewAddress
+    GetReceivedByAddress
+    ListTransactions
+    ListUnspent
+    SignRawTransaction
+```
