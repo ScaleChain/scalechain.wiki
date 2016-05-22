@@ -34,6 +34,8 @@ scalechain {
   }
 }
 ```
+## Install prerequisites.
+ScaleChain node requires Oracle Java 8 and sbt.
 
 ## Start ScaleChain node.
 Using the following command, start a ScaleChain node. Use -p command parameter to specify the incoming port for P2P communication. RPC port is set to 8080 in the scalechain.conf.
