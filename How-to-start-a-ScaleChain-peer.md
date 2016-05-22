@@ -43,6 +43,9 @@ sbt "project scalechain-cli" "run-main io.scalechain.blockchain.cli.ScaleChainPe
 ```
 
 ## List of supported RPCs
+
+In data/scripts/jsonrpc folder, there are sample shell scripts calling RPCs.
+The followings are the list of supported RPCs.
 ```
     GetBestBlockHash
     GetBlock
@@ -61,3 +64,6 @@ sbt "project scalechain-cli" "run-main io.scalechain.blockchain.cli.ScaleChainPe
     ListUnspent
     SignRawTransaction
 ```
+
+## Known issues
+Peer communication is under construction. For now, you can test with only one node.
