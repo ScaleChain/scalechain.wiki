@@ -1,4 +1,14 @@
-# Steps 
+# Preparation Steps
+## Supported platforms 
+1. OSX, Linux platforms are supported.
+2. ScaleChain should run on Unix platforms without any error, but did not test it yet. Unix platforms will be supported in the future.
+3. Windows platform is not supported and we don't have any plan to support it.
+
+## Install prerequisites.
+ScaleChain node requires Oracle Java 8 and sbt.
+
+
+# Installation Steps 
 ## Download source code
 ```
 git clone https://github.com/scalechain/scalechain
@@ -34,8 +44,6 @@ scalechain {
   }
 }
 ```
-## Install prerequisites.
-ScaleChain node requires Oracle Java 8 and sbt.
 
 ## Start ScaleChain node.
 Using the following command, start a ScaleChain node. Use -p command parameter to specify the incoming port for P2P communication. 
