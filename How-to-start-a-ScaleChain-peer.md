@@ -59,12 +59,57 @@ cd scalechain
 sbt test
 ```
 
-## Start ScaleChain node.
+## Start a ScaleChain node.
 Using the following command, start a ScaleChain node. Use -p command parameter to specify the incoming port for P2P communication. 
 
 The command line parameter -p is the inbound port for the P2P communication, -c is the inbound port for the RPC service.
 ```
 sbt "project scalechain-cli" "run-main io.scalechain.blockchain.cli.ScaleChainPeer -p 7643 -c 8080"
+```
+
+You may see info-level logs printed on your console, saying that it failed to connect to other peers.
+It is ok, as other nodes specified by the above default configuration file is not up and running.
+
+To run other nodes as well, follow the instruction on running five sample nodes.
+
+## Running five sample nodes.
+To run the five nodes described in the scalechain.conf, you need to open five console window, and run each of the following commands in a console window.
+
+Caution : You need to run these commands in all five consoles within 3 seconds ;-)
+
+### Console 0 
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+./run.sh 0
+```
+
+### Console 1 
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+./run.sh 1
+```
+
+### Console 2
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+./run.sh 2
+```
+
+### Console 3 
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+./run.sh 3
+```
+
+### Console 4 
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+./run.sh 4
 ```
 
 ## List of supported RPCs
