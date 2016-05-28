@@ -80,6 +80,15 @@ To run the five nodes described in the scalechain.conf, you need to open five co
 
 Caution : You need to run these commands in all five consoles within 3 seconds ;-)
 
+### Copy the environment template to .env
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+cp .env-template .env
+```
+After copying the .env file, you may want to change the base port P2P_PORT_BASE. If so, you also have to change ports in the list of peers in scalechain.conf.
+
+
 ### Console 0 
 ```
 # Go to the directory where you cloned scalechain source code.
