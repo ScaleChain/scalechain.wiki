@@ -69,6 +69,9 @@ sbt "project scalechain-cli" "run-main io.scalechain.blockchain.cli.ScaleChainPe
 
 You may see info-level logs printed on your console, saying that it failed to connect to other peers.
 It is ok, as other nodes specified by the above default configuration file is not up and running.
+```
+00:18:59.480 [nioEventLoopGroup-120-1] INFO i.s.b.net.p2p.RetryingConnector - Connection to 127.0.0.1:7645 failed. Will try in a second.
+```
 
 To run other nodes as well, follow the instruction on running five sample nodes.
 
