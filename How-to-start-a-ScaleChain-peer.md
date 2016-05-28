@@ -45,6 +45,20 @@ scalechain {
 }
 ```
 
+## Build ScaleChain.
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+sbt compile
+```
+
+## (Optional) Run sanity tests.
+```
+# Go to the directory where you cloned scalechain source code.
+cd scalechain 
+sbt test
+```
+
 ## Start ScaleChain node.
 Using the following command, start a ScaleChain node. Use -p command parameter to specify the incoming port for P2P communication. 
 
