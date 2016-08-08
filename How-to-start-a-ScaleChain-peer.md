@@ -7,6 +7,15 @@
 ## Install prerequisites.
 ScaleChain node requires Oracle Java 8 and sbt.
 
+## For linux, build rocksdb v4.8 
+For linux machines, you need to build rocksdb v4.8 and copy the rocksdb jar file into scalechain-storage/lib
+```
+git clone https://github.com/facebook/rocksdb
+git checkout v4.8
+make rocksdbjava
+# Copy the jar file. <ScaleChain folder> is where you cloned scalechin source code from github.
+cp target/rocksdbjni-4.8.0-linux64.jar <ScaleChain folder>/scalechain-storage/lib
+```
 
 # Installation Steps 
 ## Download source code
@@ -15,7 +24,7 @@ git clone https://github.com/scalechain/scalechain
 ```
 
 ## Edit the scalechain configuration file.
-You can edit IP address of peers and also the account name, where a receiving address is generated to get the reward of mining.
+You can edit IP address of peers and also the account name, where a receiving address is generated to get the reward of mining. For testing purpose, we do not recommend to change these configurations, as shell scripts such as run.sh depends on the configuration.
 
 scalechain-cli/src/main/resources/scalechain.conf
 ```
@@ -42,7 +51,19 @@ scalechain {
     name = "testnet"
   }
   mining {
+    max_block_size = 131072 
     account = "_FOR_TEST_ONLY"
+    address = "n3KyfQbGr6bDRbyZMTb3x69npriXotyhd3"
+  }
+
+  # If private is defined, the is a permissioned node in a private blockchain.
+  private = 1
+
+  storage {
+    cassandra.ignore {
+      address = "127.0.0.1"
+      port = 9042
+    }
   }
 }
 ```
@@ -153,4 +174,4 @@ The followings are the list of supported RPCs.
 Peer-to-Peer protocol, block/transaction data format, RPC interfaces, script operations are compatible to Bitcoin.
 
 ## Project status
-Under heavy construction. Some features are missing and not compatible to Bitcoin. Ex> Standard Transaction checking. Mining does not collect transactions based on priority and fees, but simply collect all valid transactiosn. No block size limit, but need to check the block size. Peer to peer networking is under construction. CLI commands are not ready yet.
+Under heavy construction. Current project status is experimental.
